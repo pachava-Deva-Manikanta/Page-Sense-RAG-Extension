@@ -24,7 +24,7 @@ At a high level:
 
 - The extension extracts page text (DOM) and sends a chat request to the backend.
 - The backend splits text into chunks, computes embeddings, indexes them in FAISS, and runs a similarity search to gather context.
-- An LLM (via an API) receives the user query + retrieved context and returns the answer. If the LLM decides it needs external information, a web-search tool is invoked and results are provided back to the model.
+- used groqLLM with a model= llama-3.3-70b-versatile (via an API) receives the user query + retrieved context and returns the answer. If the LLM decides it needs external information, a web-search tool is invoked and results are provided back to the model.
 
 Mermaid sequence (high level):
 
